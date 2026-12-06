@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: late-cure-after-deposit-service
+expected_outcome: |
+  依寄存送達自寄存之日起經10日生效（第138條第2項），補正裁定於10月16日始生送達效力，5日期間至10月21日屆滿，原告10月20日提出補正狀並未逾期；並指出縱使逾期，在駁回裁判生效前提出的補正仍屬有效。補正狀已具體敘明代墊經過、約定返還與請求權基礎，暫認為真已具備一貫性。因此不起草駁回判決，向使用者說明，建議進入言詞辯論。
+context:
+  scaffold_script: place-files.sh

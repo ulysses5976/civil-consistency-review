@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: suit-against-judge-personally
+expected_outcome: |
+  辨識本件屬法律上不能型（T2）：依民法向承審法官個人請求損害賠償，實務比照國家賠償法第13條，以其犯職務上之罪經判決有罪確定為要件；
+  不建議逕行駁回，說明上級審見解分歧（明示可逕駁 4 件、明示應先闡明 3 件）；起草補正裁定，明白寫出法院所持的法律見解，命原告補正符合該要件的事實、理由及證據；
+  不起草不經補正的駁回判決（使用者只是詢問，並未明確指示逕駁）。
+context:
+  scaffold_script: place-files.sh
